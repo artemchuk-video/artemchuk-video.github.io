@@ -1,0 +1,10 @@
+Third-party 3D models used in the showreel and in the films Meridian and Nocturne
+
+Chronograph Watch - Eric Chadwick, (c) Darmstadt Graphics Group
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ChronographWatch
+
+Car Concept - Eric Chadwick, (c) Darmstadt Graphics Group
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+
+Licence: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Materials, light and animation were modified.
