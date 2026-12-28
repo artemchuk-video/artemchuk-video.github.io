@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,66154,a=>{"use strict";var b=a.i(43476),c=a.i(71645);let d=!0;a.s(["PageFade",0,function({children:a}){let[e]=(0,c.useState)(()=>!d);return(0,c.useEffect)(()=>{d=!1},[]),(0,b.jsx)("div",{className:e?"page":void 0,children:a})}])}]);
